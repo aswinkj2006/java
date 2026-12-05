@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <title>Java OOP &amp; DSA Practice Collection</title>
+  <rect width="1200" height="320" rx="24" fill="#0F141E" />
+  <rect x="1" y="1" width="1198" height="318" rx="23" stroke="#2D3748" stroke-width="2" />
+  <g transform="translate(64, 64)">
+    <rect x="0" y="0" width="240" height="36" rx="18" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+    <text x="120" y="24" text-anchor="middle" fill="#FCD34D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">JAVA OOP &amp; DSA</text>
+    <text x="0" y="116" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="800">Java Practice</text>
+    <text x="0" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">Core Java exercises: OOP, collections, exceptions, streams, multithreading, and Swing GUIs.</text>
+  </g>
+</svg>
